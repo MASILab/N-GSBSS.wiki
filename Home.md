@@ -34,6 +34,9 @@ Each subject folder should have following files (Eg: for subj1)
         --> mod1_1.nii.gz, ... mod2_j.nii.gz
     - txt_files_0/
         --> prop_1.txt, prop_k.txt
+    - searchdir/
+        --> odi.nii.gz
+        --> viso.nii.gz
 
 Dependencies:
 * MaCRUISE pipeline to generate central surface and surface based properties (Eg: cortical thickness)
