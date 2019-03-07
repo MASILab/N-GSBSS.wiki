@@ -18,7 +18,7 @@ This pipeline accepts list of subjects with
 File structure:
 * INPUTS
      - subjlist.txt
-     - avgT1_Dartel_IXI550_MNI152.nii – target MNI template
+     - TPM_template.nii – target MNI template
      - centralSurf_antsDeform.gii – target surface
      - subj1/
      - subj2/
@@ -26,7 +26,7 @@ File structure:
 
 Each subject folder should have following files (Eg: for subj1)
 * subj1
-    - T1.nii.gz
+    - T1.nii.gz (Skull stripped)
     - insurface_0/ target_image_GMimg_centralSurf.asc
     - label_files_0/
         --> label_1.nii.gz, ... label_i.nii.gz
