@@ -24,6 +24,13 @@ File structure:
      - subj2/
      - subjn/
 
+subjlist.txt
+name
+subj1
+subj2
+..
+subjn
+
 Each subject folder should have following files (Eg: for subj1)
 * subj1
     - T1.nii.gz (Skull stripped)
