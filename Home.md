@@ -10,7 +10,7 @@ This pipeline accepts list of subjects with
    - list of "**co-registered**" multi modal volume images and 
    - list of vertex based text properties to generate GSBSS based mapping files. 
 
-**Prerequisite MaCRUISE and MultiAtlas pipeline**
+**Prerequisite MaCRUISE and SLANT pipeline**
  Instructions at the bottom of the page
 
 ***
@@ -68,11 +68,12 @@ The INPUTS directory should have the following:
 
 orig_target_seg.nii.gz  T1.nii.gz
 
-## Prerequisite Multi Atlas pipeline 
+## Prerequisite SLANT pipeline 
 
-### Full command to run MultiAtlas from command line
-sudo docker run --rm -v $(pwd)/INPUTS/:/INPUTS/ -v $(pwd)/OUTPUTS/:/OUTPUTS/ vuiiscci/vuiiscci:Multi_Atlas_v2_1_0 xvfb-run -a --server-args="-screen 0 1920x1200x24 -ac +extension GLX" /extra/Multi_Atlas_v2_1_0
+### Get the docker
+sudo docker pull vuiiscci/slant:deep_brain_seg_v1_0_0
+
+More details: https://github.com/MASILab/SLANTbrainSeg/
 
 The INPUTS directory should have the following:
-
 T1.nii.gz
